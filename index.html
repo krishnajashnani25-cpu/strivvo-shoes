@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strivvo Shoes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Strivvo Shoes</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h2>Unleash Your Style with Strivvo Shoes</h2>
+        <p>Trendy, Comfortable, Affordable</p>
+        <button onclick="alert('Welcome to Strivvo Shoes!')">Shop Now</button>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2>Our Shoes</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://i.ibb.co/6Wt5wTS/shoe1.jpg" alt="Shoe 1">
+                <h3>Sporty Sneakers</h3>
+                <p>₹799</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.ibb.co/Xx7F0T9/shoe2.jpg" alt="Shoe 2">
+                <h3>Casual Shoes</h3>
+                <p>₹699</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.ibb.co/0fhzH8S/shoe3.jpg" alt="Shoe 3">
+                <h3>Formal Shoes</h3>
+                <p>₹899</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.ibb.co/Jv9yz6V/shoe4.jpg" alt="Shoe 4">
+                <h3>Running Shoes</h3>
+                <p>₹749</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.ibb.co/nB3YsxL/shoe5.jpg" alt="Shoe 5">
+                <h3>Leather Shoes</h3>
+                <p>₹1099</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.ibb.co/WK2vD3H/shoe6.jpg" alt="Shoe 6">
+                <h3>Canvas Sneakers</h3>
+                <p>₹699</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.ibb.co/z7h7yYx/shoe7.jpg" alt="Shoe 7">
+                <h3>High Tops</h3>
+                <p>₹849</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.ibb.co/8N4QvRt/shoe8.jpg" alt="Shoe 8">
+                <h3>Slip-On Shoes</h3>
+                <p>₹649</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="https://i.ibb.co/3NqCwKk/shoe9.jpg" alt="Shoe 9">
+                <h3>Elegant Loafers</h3>
+                <p>₹999</p>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="submitForm(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Strivvo Shoes. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
